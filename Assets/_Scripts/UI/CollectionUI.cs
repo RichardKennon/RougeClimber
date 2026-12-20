@@ -2,7 +2,7 @@ using UnityEngine;
 using TMPro;
 
 
-public class CarryUI : MonoBehaviour
+public class CollectionUI : MonoBehaviour
 {
     public PlayerGrab playerGrab;
 
