@@ -13,9 +13,6 @@ public class GameManager : MonoBehaviour
     public GameObject losePanel;
     public GameObject winPanel;
 
-    public bool winableScene = true;
-
-
     [Header("Input Settings")]
     public InputActionReference pauseAction;
 
@@ -40,10 +37,6 @@ public class GameManager : MonoBehaviour
             PauseMenu(false);
         }
 
-        if (FindObjectsByType<EnemyTarget>().Length == 0 && winableScene)
-        {
-            WinGame();
-        }    
     }
 
 // If Engage is true, the pause menu will be displayed, else it will disengage, or SetInactive.

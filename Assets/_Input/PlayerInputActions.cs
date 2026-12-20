@@ -143,16 +143,6 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                     ""priority"": 0
                 },
                 {
-                    ""name"": ""CycleTarget"",
-                    ""type"": ""Button"",
-                    ""id"": ""c8f8e79e-e4ec-479f-8ab0-56c697aa3161"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false,
-                    ""priority"": 0
-                },
-                {
                     ""name"": ""Look"",
                     ""type"": ""Value"",
                     ""id"": ""d2c3e3e7-4744-4173-8a5d-d646f65390cc"",
@@ -160,46 +150,6 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""interactions"": """",
                     ""initialStateCheck"": true,
-                    ""priority"": 0
-                },
-                {
-                    ""name"": ""CameraToggle"",
-                    ""type"": ""Button"",
-                    ""id"": ""09eb89fc-4a61-44d8-b0a7-9b601bbeb655"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false,
-                    ""priority"": 0
-                },
-                {
-                    ""name"": ""CameraTurn"",
-                    ""type"": ""Button"",
-                    ""id"": ""c37bed8d-3307-4363-b78d-501bc72c5b56"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false,
-                    ""priority"": 0
-                },
-                {
-                    ""name"": ""FocusAim"",
-                    ""type"": ""Button"",
-                    ""id"": ""2ae2d8e7-8364-4b23-82f2-db051f79ed58"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false,
-                    ""priority"": 0
-                },
-                {
-                    ""name"": ""LockTarget"",
-                    ""type"": ""Button"",
-                    ""id"": ""1f62c497-9555-4c7f-a1f6-c84f9f55a6aa"",
-                    ""expectedControlType"": """",
-                    ""processors"": """",
-                    ""interactions"": """",
-                    ""initialStateCheck"": false,
                     ""priority"": 0
                 },
                 {
@@ -355,17 +305,6 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
-                    ""id"": ""3b567297-0760-45c7-811e-181d71e10b7a"",
-                    ""path"": ""<Keyboard>/tab"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""CycleTarget"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
                     ""id"": ""96339610-16e9-4cb0-a523-7e89a8c899d1"",
                     ""path"": ""<Mouse>/delta"",
                     ""interactions"": """",
@@ -385,72 +324,6 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                     ""action"": ""Look"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""98b1ccc3-a0d2-4d48-9101-026652bef60e"",
-                    ""path"": ""<Keyboard>/v"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""CameraToggle"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""4b3fc2f0-1f75-4e4c-8453-94cb9507b9b0"",
-                    ""path"": ""<Mouse>/rightButton"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""CameraTurn"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""aa0b9b98-233e-4053-9bce-5e7f5dd3c6b0"",
-                    ""path"": ""<Mouse>/rightButton"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""FocusAim"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": ""One Modifier"",
-                    ""id"": ""7aff937e-0a28-4d60-b1f3-0cda86b4a74e"",
-                    ""path"": ""OneModifier(overrideModifiersNeedToBePressedFirst=true)"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""LockTarget"",
-                    ""isComposite"": true,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": ""modifier"",
-                    ""id"": ""3165fb84-a53a-41f2-92cc-e31f688c30e9"",
-                    ""path"": ""<Keyboard>/ctrl"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""LockTarget"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": true
-                },
-                {
-                    ""name"": ""binding"",
-                    ""id"": ""802de938-53a9-43b5-9382-4557505db44a"",
-                    ""path"": ""<Keyboard>/t"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""LockTarget"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": true
                 },
                 {
                     ""name"": """",
@@ -574,12 +447,7 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         m_Player_Grab = m_Player.FindAction("Grab", throwIfNotFound: true);
         m_Player_Jump = m_Player.FindAction("Jump", throwIfNotFound: true);
         m_Player_Throw = m_Player.FindAction("Throw", throwIfNotFound: true);
-        m_Player_CycleTarget = m_Player.FindAction("CycleTarget", throwIfNotFound: true);
         m_Player_Look = m_Player.FindAction("Look", throwIfNotFound: true);
-        m_Player_CameraToggle = m_Player.FindAction("CameraToggle", throwIfNotFound: true);
-        m_Player_CameraTurn = m_Player.FindAction("CameraTurn", throwIfNotFound: true);
-        m_Player_FocusAim = m_Player.FindAction("FocusAim", throwIfNotFound: true);
-        m_Player_LockTarget = m_Player.FindAction("LockTarget", throwIfNotFound: true);
         m_Player_Pause = m_Player.FindAction("Pause", throwIfNotFound: true);
         m_Player_Save = m_Player.FindAction("Save", throwIfNotFound: true);
         m_Player_Load = m_Player.FindAction("Load", throwIfNotFound: true);
@@ -670,12 +538,7 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
     private readonly InputAction m_Player_Grab;
     private readonly InputAction m_Player_Jump;
     private readonly InputAction m_Player_Throw;
-    private readonly InputAction m_Player_CycleTarget;
     private readonly InputAction m_Player_Look;
-    private readonly InputAction m_Player_CameraToggle;
-    private readonly InputAction m_Player_CameraTurn;
-    private readonly InputAction m_Player_FocusAim;
-    private readonly InputAction m_Player_LockTarget;
     private readonly InputAction m_Player_Pause;
     private readonly InputAction m_Player_Save;
     private readonly InputAction m_Player_Load;
@@ -713,29 +576,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         /// </summary>
         public InputAction @Throw => m_Wrapper.m_Player_Throw;
         /// <summary>
-        /// Provides access to the underlying input action "Player/CycleTarget".
-        /// </summary>
-        public InputAction @CycleTarget => m_Wrapper.m_Player_CycleTarget;
-        /// <summary>
         /// Provides access to the underlying input action "Player/Look".
         /// </summary>
         public InputAction @Look => m_Wrapper.m_Player_Look;
-        /// <summary>
-        /// Provides access to the underlying input action "Player/CameraToggle".
-        /// </summary>
-        public InputAction @CameraToggle => m_Wrapper.m_Player_CameraToggle;
-        /// <summary>
-        /// Provides access to the underlying input action "Player/CameraTurn".
-        /// </summary>
-        public InputAction @CameraTurn => m_Wrapper.m_Player_CameraTurn;
-        /// <summary>
-        /// Provides access to the underlying input action "Player/FocusAim".
-        /// </summary>
-        public InputAction @FocusAim => m_Wrapper.m_Player_FocusAim;
-        /// <summary>
-        /// Provides access to the underlying input action "Player/LockTarget".
-        /// </summary>
-        public InputAction @LockTarget => m_Wrapper.m_Player_LockTarget;
         /// <summary>
         /// Provides access to the underlying input action "Player/Pause".
         /// </summary>
@@ -797,24 +640,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
             @Throw.started += instance.OnThrow;
             @Throw.performed += instance.OnThrow;
             @Throw.canceled += instance.OnThrow;
-            @CycleTarget.started += instance.OnCycleTarget;
-            @CycleTarget.performed += instance.OnCycleTarget;
-            @CycleTarget.canceled += instance.OnCycleTarget;
             @Look.started += instance.OnLook;
             @Look.performed += instance.OnLook;
             @Look.canceled += instance.OnLook;
-            @CameraToggle.started += instance.OnCameraToggle;
-            @CameraToggle.performed += instance.OnCameraToggle;
-            @CameraToggle.canceled += instance.OnCameraToggle;
-            @CameraTurn.started += instance.OnCameraTurn;
-            @CameraTurn.performed += instance.OnCameraTurn;
-            @CameraTurn.canceled += instance.OnCameraTurn;
-            @FocusAim.started += instance.OnFocusAim;
-            @FocusAim.performed += instance.OnFocusAim;
-            @FocusAim.canceled += instance.OnFocusAim;
-            @LockTarget.started += instance.OnLockTarget;
-            @LockTarget.performed += instance.OnLockTarget;
-            @LockTarget.canceled += instance.OnLockTarget;
             @Pause.started += instance.OnPause;
             @Pause.performed += instance.OnPause;
             @Pause.canceled += instance.OnPause;
@@ -856,24 +684,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
             @Throw.started -= instance.OnThrow;
             @Throw.performed -= instance.OnThrow;
             @Throw.canceled -= instance.OnThrow;
-            @CycleTarget.started -= instance.OnCycleTarget;
-            @CycleTarget.performed -= instance.OnCycleTarget;
-            @CycleTarget.canceled -= instance.OnCycleTarget;
             @Look.started -= instance.OnLook;
             @Look.performed -= instance.OnLook;
             @Look.canceled -= instance.OnLook;
-            @CameraToggle.started -= instance.OnCameraToggle;
-            @CameraToggle.performed -= instance.OnCameraToggle;
-            @CameraToggle.canceled -= instance.OnCameraToggle;
-            @CameraTurn.started -= instance.OnCameraTurn;
-            @CameraTurn.performed -= instance.OnCameraTurn;
-            @CameraTurn.canceled -= instance.OnCameraTurn;
-            @FocusAim.started -= instance.OnFocusAim;
-            @FocusAim.performed -= instance.OnFocusAim;
-            @FocusAim.canceled -= instance.OnFocusAim;
-            @LockTarget.started -= instance.OnLockTarget;
-            @LockTarget.performed -= instance.OnLockTarget;
-            @LockTarget.canceled -= instance.OnLockTarget;
             @Pause.started -= instance.OnPause;
             @Pause.performed -= instance.OnPause;
             @Pause.canceled -= instance.OnPause;
@@ -965,47 +778,12 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnThrow(InputAction.CallbackContext context);
         /// <summary>
-        /// Method invoked when associated input action "CycleTarget" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnCycleTarget(InputAction.CallbackContext context);
-        /// <summary>
         /// Method invoked when associated input action "Look" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
         /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnLook(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "CameraToggle" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnCameraToggle(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "CameraTurn" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnCameraTurn(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "FocusAim" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnFocusAim(InputAction.CallbackContext context);
-        /// <summary>
-        /// Method invoked when associated input action "LockTarget" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
-        /// </summary>
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
-        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnLockTarget(InputAction.CallbackContext context);
         /// <summary>
         /// Method invoked when associated input action "Pause" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
