@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 7dbb88fcee8975c4c9dfdd09c4a6cf27, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -11257,6 +11257,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4086129408533857531, guid: 72b96c9f4d7e913418c1b38fc5e30029, type: 3}
   m_PrefabInstance: {fileID: 2061211734}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1643204162 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 751788096683655758, guid: 1c39f6d7d987c184c87459eadb697003, type: 3}
+  m_PrefabInstance: {fileID: 8282432986785651276}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1 &1659001779
 GameObject:
   m_ObjectHideFlags: 0
@@ -14537,7 +14548,7 @@ PrefabInstance:
     - target: {fileID: 2391230902171327786, guid: d855a9c62ca767545b281ba477221745, type: 3}
       propertyPath: healthText
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1643204162}
     - target: {fileID: 2391230902171327786, guid: d855a9c62ca767545b281ba477221745, type: 3}
       propertyPath: healthSlider
       value: 
@@ -14604,18 +14615,6 @@ PrefabInstance:
       value: LevelFinishedGem
       objectReference: {fileID: 0}
     - target: {fileID: 5560414021074867739, guid: b9106709e42f2e244adaab2c2ff4f1ac, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2.07
-      objectReference: {fileID: 0}
-    - target: {fileID: 5560414021074867739, guid: b9106709e42f2e244adaab2c2ff4f1ac, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 2.07
-      objectReference: {fileID: 0}
-    - target: {fileID: 5560414021074867739, guid: b9106709e42f2e244adaab2c2ff4f1ac, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 2.07
-      objectReference: {fileID: 0}
-    - target: {fileID: 5560414021074867739, guid: b9106709e42f2e244adaab2c2ff4f1ac, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.033274982
       objectReference: {fileID: 0}
@@ -14654,10 +14653,6 @@ PrefabInstance:
     - target: {fileID: 5560414021074867739, guid: b9106709e42f2e244adaab2c2ff4f1ac, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5560414021074867739, guid: b9106709e42f2e244adaab2c2ff4f1ac, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -12,7 +12,6 @@ public class CollectionUI : MonoBehaviour
 
     void Update()
     {
-        carryInfoText.text = "Carrying: " + playerGrab.carriedItemName +
-        "\nWeight: " + playerGrab.carriedWeight + "\nJump Force: " + playerJump.CurrentJumpForce.ToString("F1");
+        
     }
 }
