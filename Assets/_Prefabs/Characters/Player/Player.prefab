@@ -1016,7 +1016,7 @@ Animator:
   m_GameObject: {fileID: 3367778966355911397}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: 3ca57c8f19c51fd4aa1bef0ca009980c, type: 3}
-  m_Controller: {fileID: 9100000, guid: 7613f0d044d07314096053ce449e3a8b, type: 2}
+  m_Controller: {fileID: 9100000, guid: a6267aee5d27d8640a5f9dbe901317b3, type: 2}
   m_CullingMode: 1
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -2065,6 +2065,10 @@ MonoBehaviour:
   target: {fileID: 4450602977033819661}
   lookAction: {fileID: -2171477191717845496, guid: 94eb8514969e5c24bb60bd4e7a660c5b, type: 3}
   rotationSpeed: 120
+  mouseSensitivity: 0.12
+  lookResponsiveness: 18
+  followResponsiveness: 25
+  lookDeadZone: 0.01
   minPitch: -30
   maxPitch: 60
   normalOffset: {x: 0, y: 3, z: -6}
@@ -3044,9 +3048,9 @@ Rigidbody:
   m_ImplicitTensor: 1
   m_UseGravity: 1
   m_IsKinematic: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_Constraints: 112
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
 --- !u!136 &18144612581633994
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -3083,6 +3087,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 8
+  acceleration: 35
+  deceleration: 40
+  rotationResponsiveness: 12
   moveAction: {fileID: -8422827904037292286, guid: 94eb8514969e5c24bb60bd4e7a660c5b, type: 3}
   thirdPersonCamera: {fileID: 6851844727574381127}
 --- !u!114 &3413290913587209630

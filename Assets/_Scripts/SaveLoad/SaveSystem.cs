@@ -1,5 +1,6 @@
 using System.IO;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class SaveSystem : MonoBehaviour
 {
@@ -13,7 +14,10 @@ public class SaveSystem : MonoBehaviour
 
     private void Start()
     {
-        LoadGame();
+        if (playerHealth != null && playerTransform != null)
+        {
+            LoadGame();
+        }
     }
 
     private void Awake()
@@ -25,6 +29,12 @@ public class SaveSystem : MonoBehaviour
 
     public void SaveGame()
     {
+        if (playerHealth == null || playerTransform == null)
+        {
+            Debug.LogWarning("Cannot save: player references are not assigned.");
+            return;
+        }
+
         SaveData data = new SaveData();
 
         data.playerHealth = playerHealth.CurrentHealth;
@@ -46,6 +56,12 @@ public class SaveSystem : MonoBehaviour
         if (!File.Exists(savePath))
         {
             Debug.Log("No save file found.");
+            return;
+        }
+
+        if (playerHealth == null || playerTransform == null)
+        {
+            Debug.LogWarning("Cannot load: player references are not assigned.");
             return;
         }
 
@@ -82,5 +98,27 @@ public class SaveSystem : MonoBehaviour
 
             Debug.Log("Save Deleted");
         }
+    }
+
+    public bool HasSave()
+    {
+        return File.Exists(savePath);
+    }
+
+    public void ContinueGame(int sceneIndex)
+    {
+        if (!HasSave())
+        {
+            Debug.Log("Cannot continue: no save file found.");
+            return;
+        }
+
+        SceneManager.LoadScene(sceneIndex);
+    }
+
+    public void NewGame(int sceneIndex)
+    {
+        DeleteSave();
+        SceneManager.LoadScene(sceneIndex);
     }
 }

@@ -12,11 +12,11 @@ public class SaveLoadInput : MonoBehaviour
 
     void Update()
     {
-        if (save.action.triggered)
+        if (save != null && save.action.triggered)
         {
             Save();
         }
-        else if (load.action.triggered)
+        else if (load != null && load.action.triggered)
         {
             Load();
         }
@@ -24,11 +24,42 @@ public class SaveLoadInput : MonoBehaviour
 
     public void Save()
     {
-        saveSystem.SaveGame();
+        if (saveSystem != null)
+        {
+            saveSystem.SaveGame();
+        }
     }
 
     public void Load()
     {
-        saveSystem.LoadGame();
+        if (saveSystem != null)
+        {
+            saveSystem.LoadGame();
+        }
+    }
+
+    public void ContinueGame(int sceneIndex)
+    {
+        if (saveSystem != null)
+        {
+            saveSystem.ContinueGame(sceneIndex);
+        }
+    }
+
+    public void NewGame(int sceneIndex)
+    {
+        if (saveSystem != null)
+        {
+            saveSystem.NewGame(sceneIndex);
+        }
+    }
+
+    public void QuitGame()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
+#endif
     }
 }

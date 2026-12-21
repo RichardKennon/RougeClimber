@@ -45,7 +45,6 @@ public class PlayerJump : MonoBehaviour
         }
 
         CurrentJumpForce = Mathf.Max(CurrentJumpForce, 2f);
-
         isGrounded = Physics.CheckSphere(groundCheck.position, groundDistance, groundLayer);
 
         if (jumpAction.action.triggered && isGrounded)
