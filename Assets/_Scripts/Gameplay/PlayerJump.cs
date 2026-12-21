@@ -14,9 +14,6 @@ public class PlayerJump : MonoBehaviour
     public float groundDistance = 0.25f;
     public LayerMask groundLayer;
 
-    [Header("Weight Setting")]
-    public PlayerGrab playerGrab;
-
     [Header("Animation")]
     public PlayerAnimatorController animatorController;
 
@@ -38,11 +35,6 @@ public class PlayerJump : MonoBehaviour
     void Update()
     {
         CurrentJumpForce = jumpForce;
-
-        if (playerGrab.carriedWeight > 0)
-        {
-            CurrentJumpForce -= playerGrab.carriedWeight * 0.1f;
-        }
 
         CurrentJumpForce = Mathf.Max(CurrentJumpForce, 2f);
         isGrounded = Physics.CheckSphere(groundCheck.position, groundDistance, groundLayer);

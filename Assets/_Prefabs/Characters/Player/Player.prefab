@@ -2988,9 +2988,7 @@ GameObject:
   - component: {fileID: 4504980621905871906}
   - component: {fileID: 18144612581633994}
   - component: {fileID: 5358950798286818022}
-  - component: {fileID: 3413290913587209630}
   - component: {fileID: 6883739530061855757}
-  - component: {fileID: 6571895948672081318}
   - component: {fileID: 2391230902171327786}
   - component: {fileID: 7498536890899695515}
   - component: {fileID: 2168207251010533732}
@@ -3092,25 +3090,6 @@ MonoBehaviour:
   rotationResponsiveness: 12
   moveAction: {fileID: -8422827904037292286, guid: 94eb8514969e5c24bb60bd4e7a660c5b, type: 3}
   thirdPersonCamera: {fileID: 6851844727574381127}
---- !u!114 &3413290913587209630
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8594491013044607050}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d521ea9214412b14ba76ed875a560c07, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerGrab
-  grabAction: {fileID: 3193603455269774045, guid: 94eb8514969e5c24bb60bd4e7a660c5b, type: 3}
-  holdPoint: {fileID: 2009450547398722374}
-  carriedItemName: Nothing
-  carriedWeight: 0
-  infiniteAmmo: 0
-  ThrowPrefab: {fileID: 6843989246588594151, guid: cf772c4f5b5c4e34eb595c605396c855, type: 3}
-  timeDelay: 1
 --- !u!114 &6883739530061855757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3130,23 +3109,8 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
-  playerGrab: {fileID: 3413290913587209630}
+  playerGrab: {fileID: 0}
   animatorController: {fileID: 7498536890899695515}
---- !u!114 &6571895948672081318
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8594491013044607050}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2de5f132f40e061448794f9e5db52010, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerThrow
-  throwAction: {fileID: -1380837424184395829, guid: 94eb8514969e5c24bb60bd4e7a660c5b, type: 3}
-  playerGrab: {fileID: 3413290913587209630}
-  throwForce: 20
 --- !u!114 &2391230902171327786
 MonoBehaviour:
   m_ObjectHideFlags: 0
